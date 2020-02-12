@@ -20,7 +20,7 @@ The `method` field decides how the variable(s) involved in a certain scenario ar
 
 The JSON object below implements the question described above. Don't worry if it does not make sense, we will be explaining the various fields that go into the object in other sections.
 
-```
+```json
 {
     "subject": "activity",
     "algorithms": ["MPoRTv2-PUMF"],
