@@ -1,5 +1,3 @@
-# Debugging
-
 If you want to know the details about how the Planning Tool calculations work, you can debug the calculations as they're processing.
 
 ### Steps
