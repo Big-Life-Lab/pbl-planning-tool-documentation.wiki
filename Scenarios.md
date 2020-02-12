@@ -22,33 +22,40 @@ The JSON object below implements the question described above. Don't worry if it
 
 ```json
 {
-    "subject": "activity",
-    "algorithms": ["MPoRTv2-PUMF"],
-    "description": "Canadian Physical Activity Guidelines for Adults (18-64 years)",
-    "scenarios": [
-        {
-            "name": "total attribution",
-            "male": {
-                "variables": [
-                    {
-                        "variableName": "PACDEE",
-                        "method": "attribution",
-                        "targetPop": [0, 2.1],
-                        "postScenarioRange": [2.1, null]
-                    }
-                ]
-            },
-            "female": {
-                "variables": [
-                    {
-                        "variableName": "PACDEE",
-                        "method": "attribution",
-                        "targetPop": [0, 2.1],
-                        "postScenarioRange": [2.1, null]
-                    }
-                ]
-            }
-        }
+  "subject": "Activity",
+  "algorithms": ["MPoRTv2-PUMF"],
+  "description": "Physical activity - MET-hours per day",
+  "scenarios": [
+    {
+      "name": "Canadian physical activity guidelines",
+      "method": "Attribution",
+      "reference": "Canadian 24-Hour Movement Guidelines: An Integration of Physical Activity, Sedentary Behaviour, and Sleep. Canadian Society for Exercise Physiology website: https://www.csep.ca/guidelines. Accessed November 22, 2019",
+      "description": "the Canadian Physical Activity Guidelines for Adults (18+ years) of 150 minutes of moderate- to vigorous-intensity activity per week, translated into daily MET-hours.",
+      "descriptionDetails": "Respondents below the reference value are recoded to reference value (2.1 MET-hours/day), all other respondents retain their reported value. Respondents with missing values are assumed to have the population average prior to changing their exposure.",
+      "male": {
+        "variables": [
+          {
+            "variableName": "PACDEE",
+            "method": "attribution-scenario",
+            "scenarioValue": 2.1,
+            "targetPop": [0, 2.1],
+            "postScenarioRange": [2.1, null]
+          }
+        ]
+      },
+      "female": {
+        "variables": [
+          {
+            "variableName": "PACDEE",
+            "method": "attribution-scenario",
+            "scenarioValue": 2.1,
+            "targetPop": [0, 2.1],
+            "postScenarioRange": [2.1, null]
+          }
+        ]
+      }
+    }
+  ]
 }
 ```
 
