@@ -1,9 +1,3 @@
-```diff
-- NOTE: this section of the Wiki is in the process of being moved to the Batch Guidance Document.
-+ See Appendix 2 on scenario-appendix branch
-+ https://github.com/Big-Life-Lab/PBL-Planning-Tool-Guidance/blob/scenario-appendix/Rmd/08-Appendix_2.Rmd
-```
-
 Running a scenario on a population or an individual allows you to evaluate how changing a risk factor or a combination of risk factors changes the outcome of a model. Using the scenario API we can answer questions like:
 
 * How does the life expectancy of a population change if I decrease smoking by 10%?
