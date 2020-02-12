@@ -5,8 +5,8 @@ If you want to know the details about how the Planning Tool calculations work, y
 ### Steps
 
 1. Open the [Planning Tool app](https://planning.projectbiglife.ca/)
-2. Open the console. Right click anywhere on the Planning Tool page, and click `Inspect`
-3. Click the `Console` tab at the top of DevTools
+2. Open DevTools by right clicking anywhere on the Planning Tool page, and click `Inspect`. On a Mac, this can also be done by click `View => Developer => JavaScript Console`
+3. Click the `Console` tab at the top of the DevTools window
 4. Run the provided `toggleDebugger()` command
 5. Start a calculation. The output will be displayed in the `Console`
 
