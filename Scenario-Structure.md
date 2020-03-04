@@ -41,7 +41,7 @@ Let's take a closer look at our physical activity example in the scenarios page,
 In the following sections we will go over the each of the variables described in the JSON object.
 
 ## subject: `string`
-Describes the risk factors the scenarios will operate on. Used only for documentation/metadata purposes.
+Describes the risk factors the scenarios will operate on. This text will be displayed under the `Name` column in the Interventions scenario table in the app.
 
 ## algorithms: `string[]`
 Describes the algorithms the scenarios are compatible with. Currently only used for documentation/metadata purposes.
@@ -80,6 +80,6 @@ The main value that will be used to update the variable. The meaning of this val
 
 # Next Steps
 
-Take a look at the various method types we support [TODO](here)
+To find a list of the various method types we support, check out the sidebar.
 
 Or take a look at our examples section that goes over some scenarios that we use at Project Big Life [TODO](here)
