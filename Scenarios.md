@@ -61,4 +61,4 @@ The JSON object below implements the question described above. Don't worry if it
 
 
 ## Next Steps
-Go over [this](TODO) page that describes the general structure of a scenario object as well as the fields common from one object to another. 
+Go over [this](https://github.com/Big-Life-Lab/pbl-planning-tool-documentation/wiki/Scenario-Structure) page that describes the general structure of a scenario object as well as the fields common from one object to another. 
