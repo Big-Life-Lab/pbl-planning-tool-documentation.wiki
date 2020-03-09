@@ -55,6 +55,15 @@ An array of objects where each entry describes a scenario. Although the example 
 ## scenarios[scenarioIndex].name: `string`
 The name of this scenario. Used only for documentation/metadata purposes.
 
+## scenarios[scenarioIndex].reference: `string`
+A reference for this scenario. Used only for documentation/metadata purposes.
+
+## scenarios[scenarioIndex].description: `string`
+A high level description for this scenario. Used only for documentation/metadata purposes.
+
+## scenarios[scenarioIndex].descriptionDetails: `string`
+A detailed description for this scenario. Used only for documentation/metadata purposes.
+
 ## scenarios[scenarioIndex].male: `object`, scenarios[index].female: `object`
 Each scenario object should contain 2 fields, `male` and `female`, each of which describes the scenario for the corresponding sex. Both objects can be the same or different, depending on the scenario.
 
